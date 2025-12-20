@@ -1,0 +1,19 @@
+name = "mathlib-minimizer"
+version = "0.1.0"
+defaultTargets = ["mathlib-minimizer"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.27.0-rc1"
+
+[[require]]
+name = "LeanMinimizer"
+git = "https://github.com/kim-em/lean-minimizer"
+
+[[lean_lib]]
+name = "MathlibMinimizer"
+
+[[lean_exe]]
+name = "mathlib-minimizer"
+root = "Main"
