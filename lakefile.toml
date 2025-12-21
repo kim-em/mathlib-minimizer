@@ -9,7 +9,7 @@ rev = "v4.27.0-rc1"
 
 [[require]]
 name = "LeanMinimizer"
-git = "https://github.com/kim-em/lean-minimizer"
+path = "../lean-minimizer"
 
 [[lean_lib]]
 name = "MathlibMinimizer"
