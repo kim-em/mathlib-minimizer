@@ -1,6 +1,6 @@
 name = "mathlib-minimizer"
 version = "0.1.0"
-defaultTargets = ["mathlib-minimizer"]
+defaultTargets = ["MathlibMinimizer"]
 
 [[require]]
 name = "mathlib"
@@ -14,6 +14,3 @@ path = "../lean-minimizer"
 [[lean_lib]]
 name = "MathlibMinimizer"
 
-[[lean_exe]]
-name = "mathlib-minimizer"
-root = "Main"
