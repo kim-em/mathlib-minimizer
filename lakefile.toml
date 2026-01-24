@@ -4,8 +4,8 @@ defaultTargets = ["MathlibMinimizer"]
 
 [[require]]
 name = "mathlib"
-scope = "leanprover-community"
-rev = "v4.27.0-rc1"
+git = "https://github.com/leanprover-community/mathlib4-nightly-testing"
+rev = "nightly-testing"
 
 [[require]]
 name = "LeanMinimizer"
