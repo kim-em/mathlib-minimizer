@@ -5,7 +5,7 @@ defaultTargets = ["MathlibMinimizer"]
 [[require]]
 name = "mathlib"
 scope = "leanprover-community"
-rev = "v4.27.0-rc1"
+rev = "v4.28.0-rc1"
 
 [[require]]
 name = "LeanMinimizer"
@@ -14,4 +14,5 @@ rev = "master"
 
 [[lean_lib]]
 name = "MathlibMinimizer"
+leanOptions = {maxSynthPendingDepth = 3}
 
