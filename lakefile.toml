@@ -5,12 +5,12 @@ defaultTargets = ["MathlibMinimizer"]
 [[require]]
 name = "mathlib"
 scope = "leanprover-community"
-rev = "v4.38.0-rc1"
+rev = "v4.38.0-rc2"
 
 [[require]]
 name = "LeanMinimizer"
 git = "https://github.com/kim-em/lean-minimizer"
-rev = "b4301bdce5be7bf080a18a72909ba66fddadd74e"
+rev = "9b13db30896087d6fd09516d01487fa663715009"
 
 [[lean_lib]]
 name = "MathlibMinimizer"
